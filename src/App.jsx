@@ -6,10 +6,17 @@ import './index.css'
 
 const App = () => {
   const [people, setPeople] = useState(buddies)
+
+  const clearAll = () => {
+    setPeople([])
+  }
+
   return (
     <>
-      <div>{people.length} birthdays today</div>
-      <List people={people} />
+      <div style={{ textAlign: 'center', margin: '2rem', fontSize: '1.5rem' }}>
+        {people.length} birthdays today
+      </div>
+      <List people={people} clearAll={clearAll} />
     </>
   )
 }
