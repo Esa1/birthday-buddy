@@ -1,4 +1,7 @@
-React only project in Next.js course.
+React only project in Udemy John Smilga
+Complete React, Next.js & TypeScript Projects Course 2025.
+
+Hands-on React: 25+ Projects Featuring Next.js, TypeScript, Prisma, Zod, Shadcn, Axios, Router 6, Query 5, Redux Toolkit.
 
 ## Figma URL
 

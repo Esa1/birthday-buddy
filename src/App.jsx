@@ -2,7 +2,6 @@ import { useState } from 'react'
 
 import buddies from './data'
 import List from './List'
-import './index.css'
 
 const App = () => {
   const [people, setPeople] = useState(buddies)
@@ -12,12 +11,15 @@ const App = () => {
   }
 
   return (
-    <>
-      <div style={{ textAlign: 'center', margin: '2rem', fontSize: '1.5rem' }}>
-        {people.length} birthdays today
-      </div>
-      <List people={people} clearAll={clearAll} />
-    </>
+    <main style={{ flexDirection: 'column' }}>
+      <section className="container">
+        <h3> {people.length} birthdays today</h3>
+      </section>
+      <List people={people} />
+      <button onClick={clearAll} className="btn btn-block">
+        Clear All
+      </button>
+    </main>
   )
 }
 export default App
